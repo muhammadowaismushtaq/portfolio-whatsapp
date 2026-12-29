@@ -196,7 +196,7 @@ const INTENTS = [
                     Final year project: Vision-Based Human Activity Recognition (deep learning on video).</li>
                 <li><strong>Research:</strong>
                     <a href="https://doi.org/10.21203/rs.3.rs-10346557/v1" rel="noopener noreferrer" target="_blank">AI-Augmented Agile MVP Development for Lean Tech Startups</a>,
-                    preprint under review at <em>Innovations in Systems and Software Engineering</em> (Springer).</li>
+                    preprint on Research Square (2026).</li>
                 <li><strong>Research assistant</strong>, FAST School of Management · 2025–2026<br>
                     Co-author of a funded field study on sustainable development in Pakistan's date palm industry (under review).</li>
                 <li><strong>Aspire Leadership Program</strong>, 2024.</li>
