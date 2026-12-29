@@ -211,7 +211,7 @@ const INTENTS = [
                and set up the pipelines, quality gates and AI-first workflows that let a team ship fast without
                cutting corners.</p>
             <ul>
-                <li><strong>4</strong> wealth-management products shipped and scaled</li>
+                <li><strong>3</strong> wealth-management products shipped and scaled</li>
                 <li><strong>#1</strong> gold medalist, MS Software Project Management</li>
             </ul>
             <p class="message-tip">Type <strong>projects</strong> to see what he's built.</p>`,
