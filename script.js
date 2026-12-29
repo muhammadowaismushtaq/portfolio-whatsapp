@@ -213,7 +213,7 @@ const INTENTS = [
                cutting corners.</p>
             <ul>
                 <li><strong>4</strong> wealth-management products shipped and scaled</li>
-                <li><strong>5</strong> engineers led as tech lead</li>
+                <li><strong>#1</strong> gold medalist, MS Software Project Management</li>
             </ul>
             <p class="message-tip">Type <strong>projects</strong> to see what he's built.</p>`,
     },
