@@ -160,7 +160,6 @@ const INTENTS = [
             <p>Products and research Owais has worked on 👇</p>
             <ul>
                 <li><a href="https://www.softpak.com/solutions/universal-rebalancer/" rel="noopener noreferrer" target="_blank"><strong>uRebal: backend modernization</strong></a><br>2026 – Present</li>
-                <li><a href="https://www.softpak.com/solutions/urebal-hub/" rel="noopener noreferrer" target="_blank"><strong>uRebal Hub</strong></a><br>Ongoing</li>
                 <li><a href="https://partipris-invest.com/advisor-wealthdesign/" rel="noopener noreferrer" target="_blank"><strong>Advisor Sketchbook</strong></a><br>Oct 2023 – Sep 2025</li>
                 <li><a href="https://www.softpak.com/solutions/managed-accounts-rebalancing-system/" rel="noopener noreferrer" target="_blank"><strong>MARS</strong></a><br>Jun 2022 – Nov 2023</li>
                 <li><a href="https://doi.org/10.21203/rs.3.rs-10346557/v1" rel="noopener noreferrer" target="_blank"><strong>AI-Augmented Agile MVP Development</strong></a> (research)<br>2026</li>
