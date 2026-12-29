@@ -159,9 +159,8 @@ const INTENTS = [
         reply: () => `
             <p>Products and research Owais has worked on 👇</p>
             <ul>
-                <li><a href="https://www.softpak.com/solutions/universal-rebalancer/" rel="noopener noreferrer" target="_blank"><strong>uRebal: backend modernization</strong></a><br>2026 – Present</li>
-                <li><a href="https://www.softpak.com/solutions/urebal-hub/" rel="noopener noreferrer" target="_blank"><strong>uRebal Hub</strong></a><br>Ongoing</li>
-                <li><a href="https://partipris-invest.com/advisor-wealthdesign/" rel="noopener noreferrer" target="_blank"><strong>Advisor Sketchbook</strong></a><br>Oct 2023 – Sep 2025</li>
+                <li><a href="https://www.softpak.com/solutions/universal-rebalancer/" rel="noopener noreferrer" target="_blank"><strong>uRebal: backend modernization</strong></a><br>Dec 2025 – Present</li>
+                <li><a href="https://partipris-invest.com/advisor-wealthdesign/" rel="noopener noreferrer" target="_blank"><strong>Advisor Sketchbook</strong></a><br>Oct 2023 – Nov 2025</li>
                 <li><a href="https://www.softpak.com/solutions/managed-accounts-rebalancing-system/" rel="noopener noreferrer" target="_blank"><strong>MARS</strong></a><br>Jun 2022 – Nov 2023</li>
                 <li><a href="https://doi.org/10.21203/rs.3.rs-10346557/v1" rel="noopener noreferrer" target="_blank"><strong>AI-Augmented Agile MVP Development</strong></a> (research)<br>2026</li>
                 <li><a href="https://github.com/muhammadowaismushtaq/brain-tumor-detector" rel="noopener noreferrer" target="_blank"><strong>Brain Tumor Detection</strong></a> (VGG-16, 97.95% accuracy)<br>Dec 2021</li>
@@ -196,7 +195,7 @@ const INTENTS = [
                     Final year project: Vision-Based Human Activity Recognition (deep learning on video).</li>
                 <li><strong>Research:</strong>
                     <a href="https://doi.org/10.21203/rs.3.rs-10346557/v1" rel="noopener noreferrer" target="_blank">AI-Augmented Agile MVP Development for Lean Tech Startups</a>,
-                    preprint under review at <em>Innovations in Systems and Software Engineering</em> (Springer).</li>
+                    preprint on Research Square (2026).</li>
                 <li><strong>Research assistant</strong>, FAST School of Management · 2025–2026<br>
                     Co-author of a funded field study on sustainable development in Pakistan's date palm industry (under review).</li>
                 <li><strong>Aspire Leadership Program</strong>, 2024.</li>
